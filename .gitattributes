@@ -1,0 +1,2 @@
+# Preserva os bytes da versão do CSV identificada pelo SHA-256.
+/data/datatran2026.csv -text
